@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 9,
+    "solved": 10,
     "easy": 7,
-    "medium": 2,
+    "medium": 3,
     "hard": 0,
     "unknown": 0,
     "shas": {
@@ -68,6 +68,13 @@
         "language": "C++",
         "submissionId": 295818362,
         "date": "2026-12-06T08:09:54.245Z"
+      },
+      "aggressive-cows_1082559": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "C++",
+        "submissionId": 295818368,
+        "date": "2026-12-06T08:10:00.058Z"
       }
     }
   }
