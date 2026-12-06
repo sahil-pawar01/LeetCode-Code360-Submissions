@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 17,
-    "easy": 12,
+    "solved": 18,
+    "easy": 13,
     "medium": 5,
     "hard": 0,
     "unknown": 0,
@@ -124,6 +124,13 @@
         "language": "C++",
         "submissionId": 295819119,
         "date": "2026-12-06T08:27:08.824Z"
+      },
+      "check-if-the-string-is-a-palindrome_1062633": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++",
+        "submissionId": 295848046,
+        "date": "2026-12-06T17:03:12.000Z"
       }
     }
   }
