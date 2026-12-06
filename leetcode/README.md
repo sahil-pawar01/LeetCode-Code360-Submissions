@@ -15,4 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0231-power-of-two) |
+## Array
+|  |
+| ------- |
+| [1319-unique-number-of-occurrences](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
+## Hash Table
+|  |
+| ------- |
+| [1319-unique-number-of-occurrences](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 <!---LeetCode Topics End-->
