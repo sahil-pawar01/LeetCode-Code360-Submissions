@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
+| [0882-peak-index-in-a-mountain-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0882-peak-index-in-a-mountain-array) |
 | [1319-unique-number-of-occurrences](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 ## Hash Table
 |  |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0882-peak-index-in-a-mountain-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0882-peak-index-in-a-mountain-array) |
+## Ternary Search
+|  |
+| ------- |
+| [0882-peak-index-in-a-mountain-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0882-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
