@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 5,
-    "easy": 4,
+    "solved": 6,
+    "easy": 5,
     "medium": 1,
     "hard": 0,
     "unknown": 0,
@@ -40,6 +40,13 @@
         "language": "C++",
         "submissionId": 295817791,
         "date": "2026-12-06T08:00:09.627Z"
+      },
+      "sort-0-1-2_631055": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++",
+        "submissionId": 295817796,
+        "date": "2026-12-06T08:00:18.229Z"
       }
     }
   }
