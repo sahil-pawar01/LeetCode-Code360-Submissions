@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 16,
-    "easy": 11,
+    "solved": 17,
+    "easy": 12,
     "medium": 5,
     "hard": 0,
     "unknown": 0,
@@ -117,6 +117,13 @@
         "language": "C++",
         "submissionId": 295819024,
         "date": "2026-12-06T08:24:29.523Z"
+      },
+      "sum-of-two-arrays_893186": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++",
+        "submissionId": 295819119,
+        "date": "2026-12-06T08:27:08.824Z"
       }
     }
   }
