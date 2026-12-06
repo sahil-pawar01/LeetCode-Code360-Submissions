@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 4,
+    "solved": 5,
     "easy": 4,
-    "medium": 0,
+    "medium": 1,
     "hard": 0,
     "unknown": 0,
     "shas": {
@@ -33,6 +33,13 @@
         "language": "C++",
         "submissionId": 295817786,
         "date": "2026-12-06T08:00:02.241Z"
+      },
+      "triplets-with-given-sum_893028": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "C++",
+        "submissionId": 295817791,
+        "date": "2026-12-06T08:00:09.627Z"
       }
     }
   }
