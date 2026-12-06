@@ -1,8 +1,8 @@
 {
   "codingninjas": {
-    "solved": 8,
+    "solved": 9,
     "easy": 7,
-    "medium": 1,
+    "medium": 2,
     "hard": 0,
     "unknown": 0,
     "shas": {
@@ -61,6 +61,13 @@
         "language": "C++",
         "submissionId": 295818220,
         "date": "2026-12-06T08:07:35.038Z"
+      },
+      "ayush-and-ninja-test_1097574": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "C++",
+        "submissionId": 295818362,
+        "date": "2026-12-06T08:09:54.245Z"
       }
     }
   }
