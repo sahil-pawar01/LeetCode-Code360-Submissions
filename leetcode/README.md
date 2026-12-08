@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
+| [0567-permutation-in-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0567-permutation-in-string) |
 | [1319-unique-number-of-occurrences](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 ## Sorting
 |  |
@@ -49,11 +50,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0567-permutation-in-string) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/2021-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
@@ -63,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/2021-remove-all-occurrences-of-a-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
