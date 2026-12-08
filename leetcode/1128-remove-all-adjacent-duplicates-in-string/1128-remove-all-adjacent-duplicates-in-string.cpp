@@ -1,19 +1,18 @@
 class Solution {
 public:
     string removeDuplicates(string s) {
-        int i = 0;
+        string ans = "";
 
-        int n = s.length();
+        for (int i = 0; i < s.length(); i++) {
+            ans.push_back(s[i]);
 
-        while (i < n - 1) {
-            if (s[i] == s[i+1]) {
-                s.erase(i, 2);
-                i = 0;
-            } else {
-                i++;
+            if (ans.length() >= 2) {
+                if (ans[ans.length()-1] == ans[ans.length()-2]) {
+                    ans.erase(ans.length() - 2);
+                }
             }
         }
 
-        return s;
+        return ans;
     }
 };
