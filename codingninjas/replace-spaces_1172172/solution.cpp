@@ -37,15 +37,11 @@ string replaceSpaces(string &str){
 
   while(i>=0) {
     if(str[i] == ' ') {
-      str[j] = '0';
-      j--;
-      str[j] = '4';
-      j--;
-      str[j] = '@';
-      j--;
+      str[j--] = '0';
+      str[j--] = '4';
+      str[j--] = '@';
     } else {
-      str[j] = str[i];
-      j--;
+      str[j--] = str[i];
     }
 
     i--;
