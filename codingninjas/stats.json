@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 19,
-    "easy": 14,
+    "solved": 20,
+    "easy": 15,
     "medium": 5,
     "hard": 0,
     "unknown": 0,
@@ -138,6 +138,13 @@
         "language": "C++",
         "submissionId": 295946886,
         "date": "2026-12-08T08:10:46.233Z"
+      },
+      "print-like-a-wave_893268": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++",
+        "submissionId": 296048947,
+        "date": "2026-12-09T17:27:25.772Z"
       }
     }
   }
