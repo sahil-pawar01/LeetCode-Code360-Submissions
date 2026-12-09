@@ -1,13 +1,33 @@
+// #include <bits/stdc++.h> 
+// vector<int> wavePrint(vector<vector<int>> arr, int nRows, int mCols)
+// {
+//     vector<int> ans;
+//    for(int col=0; col<mCols; col++) {
+//        for(int row=0; row<nRows; row++) {
+//            if(col%2 == 0) {
+//                ans.push_back(arr[row][col]);
+//            } else {
+//                ans.push_back(arr[nRows-row-1][col]);
+//            }
+//        }
+//    }
+
+//    return ans;
+// }
+
+
 #include <bits/stdc++.h> 
 vector<int> wavePrint(vector<vector<int>> arr, int nRows, int mCols)
 {
     vector<int> ans;
    for(int col=0; col<mCols; col++) {
-       for(int row=0; row<nRows; row++) {
-           if(col%2 == 0) {
+       if(col&1) {
+           for(int row=nRows-1; row>=0; row--) {
                ans.push_back(arr[row][col]);
-           } else {
-               ans.push_back(arr[nRows-row-1][col]);
+           }
+       } else {
+           for(int row=0; row<nRows; row++) {
+               ans.push_back(arr[row][col]);
            }
        }
    }
