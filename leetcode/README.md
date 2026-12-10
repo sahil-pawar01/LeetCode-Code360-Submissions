@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0048-rotate-image) |
 | [0231-power-of-two](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0231-power-of-two) |
 ## Bit Manipulation
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0283-move-zeroes) |
@@ -79,5 +81,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
