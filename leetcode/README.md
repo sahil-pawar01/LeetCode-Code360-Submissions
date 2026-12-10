@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
@@ -69,9 +70,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/2021-remove-all-occurrences-of-a-substring) |
 ## Sliding Window
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0567-permutation-in-string) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
