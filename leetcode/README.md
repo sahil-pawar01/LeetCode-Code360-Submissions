@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0048-rotate-image) |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
 | [0231-power-of-two](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0231-power-of-two) |
 ## Bit Manipulation
 |  |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0088-merge-sorted-array) |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
@@ -93,4 +95,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sahil-pawar01/LeetCode-Code360-Submissions/tree/master/LeetCode/0204-count-primes) |
 <!---LeetCode Topics End-->
