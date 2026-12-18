@@ -1,7 +1,7 @@
 {
   "codingninjas": {
-    "solved": 20,
-    "easy": 15,
+    "solved": 21,
+    "easy": 16,
     "medium": 5,
     "hard": 0,
     "unknown": 0,
@@ -145,6 +145,13 @@
         "language": "C++",
         "submissionId": 296049582,
         "date": "2026-12-09T17:38:37.951Z"
+      },
+      "modular-exponentiation_1082146": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++",
+        "submissionId": 296642242,
+        "date": "2026-12-18T19:40:54.846Z"
       }
     }
   }
